@@ -1,0 +1,208 @@
+@font-face {
+  font-family: "TITLE";
+  src: url("../font/BebasNeue-Regular.ttf");
+}
+
+@font-face {
+  font-family: "TEXT";
+  src: url("../font/StackSansText-VariableFont_wght.ttf");
+}
+
+:root {
+  --drop-shadow: -0.1rem 0.1rem 0.5rem #000;
+  --txt: #fff;
+  --hg: #e5b304;
+  --bg: #033258;
+  --radius: 12px;
+}
+
+html {
+  font-family: "TEXT", "sans-serif";
+  text-shadow: var(--drop-shadow);
+  font-size: 100%;
+}
+
+body {
+  background-color: var(--bg);
+  background-image: linear-gradient(var(--bg) 70%, #031136);
+  background-attachment: fixed;
+  color: var(--txt);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-size: 1.5rem;
+  font-weight: 200;
+  line-height: 1.4;
+
+  @media (max-width: 599px) {
+    font-size: 1.3rem;
+  }
+}
+
+h1,
+h2,
+h3 {
+  font-family: "TITLE", "Impact", "sans-serif";
+  margin: 1rem 0;
+  font-size: 3rem;
+  line-height: 1.1;
+  letter-spacing: 0.1rem;
+}
+
+h1 {
+  position: relative;
+  z-index: 1;
+  font-size: 6rem;
+  margin-top: 0;
+  margin-bottom: 0;
+  text-wrap: balance;
+
+  @media (max-width: 599px) {
+    font-size: 3.2rem;
+  }
+}
+
+h1 span {
+  color: var(--hg);
+}
+
+h2 {
+  color: var(--hg);
+  font-size: 3.4rem;
+  margin: 0;
+
+  @media (max-width: 599px) {
+    font-size: 2.4rem;
+  }
+}
+
+p {
+  margin-top: 0;
+}
+
+b,
+strong {
+  font-weight: 700;
+}
+
+a {
+  color: var(--txt);
+  text-underline-offset: 0.3rem;
+  transition:
+    100ms text-underline-offset,
+    300ms background-color;
+}
+
+a:hover,
+a:focus {
+  background-color: #fff3;
+  text-underline-offset: 0.5rem;
+}
+
+a:active {
+  background-color: #fff5;
+}
+
+h2,
+dl {
+  text-align: left;
+}
+
+dl {
+  margin: 0;
+  list-style: inside dotted;
+}
+
+dt {
+  margin-top: 2rem;
+}
+
+.italics {
+  font-style: italic;
+}
+
+.strikethrough {
+  text-decoration: line-through;
+}
+
+.note {
+  font-style: italic;
+  font-size: 1.1rem;
+  margin-top: 3rem;
+}
+
+#wrapper {
+  max-width: 1000px;
+  padding: 4rem 5rem 1rem;
+  margin: 0 auto;
+  text-align: center;
+
+  @media (max-width: 599px) {
+    padding: 1rem;
+  }
+}
+
+header {
+  margin-bottom: 6rem;
+
+  @media (max-width: 599px) {
+    margin-bottom: 3rem;
+  }
+}
+
+footer {
+  width: 100%;
+  padding-top: 1rem;
+  margin-top: 3rem;
+  border-top: 1px solid var(--txt);
+}
+
+footer p {
+  font-size: 1.1rem;
+}
+
+main {
+  min-height: 60vh;
+}
+
+.traduction,
+.meme {
+  padding: 1rem 2rem 2rem;
+  margin: 0 auto 2rem;
+}
+
+.traduction {
+  background: #000a;
+  color: var(--txt);
+  border-radius: var(--radius);
+  text-shadow: none;
+}
+
+.meme {
+  background: var(--hg);
+  color: #000;
+  border-radius: var(--radius);
+  text-shadow: none;
+  font-weight: 500;
+}
+
+.meme h2 {
+  color: #000;
+}
+
+.meme img {
+  width: 100%;
+  max-width: 50%;
+}
+
+.wrong,
+.right {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 1rem 1rem 0;
+  margin: 0;
+  border-bottom: 1px solid #000;
+}
